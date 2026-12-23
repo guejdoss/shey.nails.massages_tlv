@@ -172,3 +172,10 @@ dd.desc{order:3;flex:1 1 100%;font-weight:400;white-space:normal;color:var(--coc
   .langs button{padding:4px 7px}
   .btn-sm{padding:0 14px}
 }
+
+/* Confort au doigt sur téléphone : cibles d'au moins 40 px */
+@media (pointer:coarse){
+  .langs button{min-width:40px;min-height:40px}
+  .link{display:inline-block;padding-block:8px}
+  .faq summary{padding-block:10px}
+}
